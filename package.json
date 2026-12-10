@@ -1,0 +1,10 @@
+{
+  "name": "novacore-emote-relay",
+  "version": "1.0.0",
+  "description": "Passes NovaCore emote messages between friends in the same room.",
+  "main": "relay.js",
+  "scripts": { "start": "node relay.js" },
+  "engines": { "node": ">=18" },
+  "license": "UNLICENSED",
+  "private": true
+}
